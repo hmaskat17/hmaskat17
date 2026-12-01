@@ -2,7 +2,7 @@
 
 # Full Stack Developer
 
-**Six years of experience developing web services using modern web technologies for the public sector.**
+**Six years of professional experience developing web services for the public sector using modern web technologies.**
 
 Full stack development · Data integrations · UI/UX
 
@@ -14,18 +14,17 @@ Full stack development · Data integrations · UI/UX
 
 My core technical experience is in TypeScript, Angular, Node.js, SQL and Azure.
 I've worked across the full development lifecycle — from frontend development
-and backend services to APIs, data integrations, databases, cloud environments
-and collaborating with partners.
+and backend services to UI/UX design, CI/CD, APIs, data integrations, databases, cloud environments.
 
 I'm particularly interested in developing my skills in **system design and
-architecture**, **scaling applications**, **generative AI integrations** and
+architecture**, **scaling applications**, **AI integrations** and
 **GIS/mapping solutions**.
 
 ### What I work with
 
 `Node.js` `TypeScript` `Angular` `Ionic` `Microsoft Azure` `Azure AD B2C`
 `Azure Functions` `Relational databases` `REST API` `GitHub Copilot`
-`GitHub Actions` `Directus`
+`GitHub Actions` `Directus` `Leaflet` `Mapbox`
 
 ---
 
@@ -40,10 +39,8 @@ architecture**, **scaling applications**, **generative AI integrations** and
 </div>
 
 <sub>
-Snapshot from November 2026 using GitHub profile contribution data across my
-configured accounts. Excludes my own repositories and includes aggregated
-private contributions. Counts follow GitHub's contribution rules and may differ
-from its profile calendar.
+Snapshot from November 2026. Excludes my own repositories and includes aggregated
+private contributions.
 </sub>
 
 ### Public contribution footprint
@@ -60,9 +57,9 @@ Contributions to public repositories owned by:
 
 ### Project showcase
 
-> [!NOTE]  
+> [!PROJECT]  
 > **Hoods.fi Kartat**
 >
-> An interactive map for exploring places, regions, themed maps and routes.
+> An interactive map for exploring categorized services, property lots and themed maps and routes provided by municipalities.
 >
 > **[Explore the map →](https://kartta.hoods.fi/)**
