@@ -57,7 +57,7 @@ Contributions to public repositories owned by:
 
 ### Project showcase
 
-> [!PROJECT]  
+> [!TIP]  
 > **Hoods.fi Kartat**
 >
 > An interactive map for exploring categorized services, property lots and themed maps and routes provided by municipalities.
